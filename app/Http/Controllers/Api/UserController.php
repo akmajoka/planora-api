@@ -10,6 +10,6 @@ class UserController extends Controller
 {
     public function index(): JsonResponse
     {
-        return response()->json(['data' => User::query()->select('id', 'name', 'email')->where('role', 'user')->orderBy('name')->get()]);
+        return response()->json(['data' => User::query()->select('id', 'name', 'email')->orderBy('name')->get()]);
     }
 }

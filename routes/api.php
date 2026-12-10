@@ -19,5 +19,8 @@ Route::middleware('auth:sanctum')->group(function () {
     Route::get('/tasks', [TaskController::class, 'index']);
     Route::middleware(EnsureAdmin::class)->get('/users', [UserController::class, 'index']);
     Route::middleware(EnsureAdmin::class)->post('/tasks', [TaskController::class, 'store']);
+    Route::middleware(EnsureAdmin::class)->put('/tasks/{task}', [TaskController::class, 'updateDetails']);
     Route::patch('/tasks/{task}', [TaskController::class, 'update']);
+    Route::post('/tasks/{task}/timer/start', [TaskController::class, 'startTimer']);
+    Route::post('/tasks/{task}/timer/stop', [TaskController::class, 'stopTimer']);
 });
