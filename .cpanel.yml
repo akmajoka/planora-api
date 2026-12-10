@@ -1,6 +1,6 @@
 ---
 deployment:
   tasks:
-    - export DEPLOYPATH="$HOME/public_html/api-swgwork-in"
+    - export DEPLOYPATH="$HOME/public_html/api-sixwallproperties-online"
     - /bin/mkdir -p "$DEPLOYPATH"
     - /bin/cp -R public/. "$DEPLOYPATH/"

@@ -38,7 +38,7 @@ All authenticated routes use Authorization: Bearer <token>. Success responses us
 
 ## Bluehost shared hosting
 
-Use cPanel Git Version Control with the repository path `~/planora-api`, outside `public_html`. The subdomain `api.swgwork.in` uses `public_html/api-swgwork-in` as its document root. The checked-in `.cpanel.yml` deploys only the contents of Laravel's `public/` directory there; the application source, `.env`, and database stay outside the public document root.
+Use cPanel Git Version Control with the repository path `~/planora-api`, outside `public_html`. The subdomain `api.sixwallproperties.online` uses `public_html/api-sixwallproperties-online` as its document root. The checked-in `.cpanel.yml` deploys only the contents of Laravel's `public/` directory there; the application source, `.env`, and database stay outside the public document root.
 
 After cloning the repository on Bluehost, create `.env` from `.env.example`, enter the full cPanel MySQL database name and username, set the database host and a strong password, then run:
 
